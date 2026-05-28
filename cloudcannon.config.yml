@@ -1,0 +1,13 @@
+# Configuration CloudCannon pour site HTML Statique
+_select_data:
+  colors:
+    - #131110
+    - #d4af37
+
+# On active l'éditeur visuel en priorité
+editor:
+  default_view: visual
+
+# Configuration de la gestion des images/médias téléversés par le client
+uploads:
+  primary_dir: assets/images
